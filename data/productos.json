@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Lámpara LED 12W luz cálida",
+    "price": 2.5,
+    "category": "iluminación",
+    "image": "img/lampara.webp"
+  },
+  {
+    "id": 2,
+    "title": "Disyuntor diferencial bipolar 2x25A",
+    "price": 18.9,
+    "category": "protección",
+    "image": "img/disyuntor.webp"
+  },
+  {
+    "id": 3,
+    "title": "Llave térmica unipolar 1x16A",
+    "price": 6.4,
+    "category": "protección",
+    "image": "img/1.png"
+  },
+  {
+    "id": 4,
+    "title": "Tomacorriente doble con tapa",
+    "price": 3.2,
+    "category": "domiciliario",
+    "image": "img/2.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Cable unipolar 2,5 mm (rollo 100 m)",
+    "price": 45.0,
+    "category": "industrial",
+    "image": "img/3.png"
+  },
+  {
+    "id": 6,
+    "title": "Tira LED 5 m RGB con control",
+    "price": 12.7,
+    "category": "iluminación",
+    "image": "img/4.webp"
+  },
+  {
+    "id": 7,
+    "title": "Enchufe inteligente Wi-Fi",
+    "price": 9.8,
+    "category": "inteligentes",
+    "image": "img/5.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Cinta aisladora 20 m",
+    "price": 1.1,
+    "category": "domiciliario",
+    "image": "img/7.jpg"
+  }
+]

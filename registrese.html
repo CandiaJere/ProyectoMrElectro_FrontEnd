@@ -4,232 +4,151 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Registrarse - Mr Electro</title>
+    <meta name="description" content="Registrate en Mr Electro para recibir novedades, ofertas y seguimiento de tus compras.">
+    <meta name="keywords" content="registro, crear cuenta, Mr Electro">
+    <meta name="author" content="Jeremías Candia">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0b2236">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="Mr Electro">
+    <meta property="og:title" content="Registrarse - Mr Electro">
+    <meta property="og:description" content="Registrate en Mr Electro para recibir novedades, ofertas y seguimiento de tus compras.">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Lora:ital,wght@0,400..700;1,400..700&family=Maven+Pro:wght@400..900&display=swap" rel="stylesheet">
-    
-   
-    <title>Registrarse - Mr Electro</title>
-    
+    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Maven+Pro:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
-
-<body>
+<body data-pagina="registrese">
+    <a class="visually-hidden-focusable saltar-contenido" href="#contenido">Saltar al contenido principal</a>
     <header>
         <div class="container">
             <div class="row">
                 <div class="col-md-6 mx-auto text-center">
-                    <a href="./index.html"><img src="./img/electro.png" class="logo" alt="Electro"></a>
+                    <a href="./index.html"><img src="./img/electro.png" class="logo" alt="Logo de Mr Electro"></a>
                     <h1 class="animate__animated animate__rubberBand"><a href="./index.html">MR ELECTRO</a></h1>
-                    <h2 class="text-light">Tienda de productos y servicios eléctricos</h2>
+                    <p class="eslogan">Tienda de productos y servicios eléctricos</p>
                 </div>
             </div>
         </div>
 
-<!-- navegador         -->
-
-        <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark">
+        <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark" aria-label="Navegación principal">
             <div class="container-fluid">
                 <a class="navbar-brand text-light" href="index.html">INICIO</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav">
+                    <ul class="navbar-nav me-auto">
                         <li class="nav-item">
-                            <a class="nav-link text-light" href="contacto.html">Contacto</a>
+                            <a class="nav-link text-light" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="productos.html">Nuestros Productos</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link text-light" href="sucursales.html">Sucursales</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-light" href="registrese.html">Registrarse</a>
+                            <a class="nav-link text-light" href="contacto.html">Contacto</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-light" href="productos.html">Nuestros Productos</a>
+                            <a class="nav-link text-light active" href="registrese.html" aria-current="page">Registrarse</a>
                         </li>
                     </ul>
+                    <button type="button" class="btn btn-outline-info btn-carrito" data-bs-toggle="offcanvas" data-bs-target="#carrito" aria-controls="carrito">
+                        <i class="bi bi-cart3" aria-hidden="true"></i> Carrito
+                        <span id="contador-carrito" class="badge bg-info text-dark" aria-label="productos en el carrito">0</span>
+                    </button>
                 </div>
             </div>
         </nav>
     </header>
 
-<br>
-
-    <div class="formulario container">
-        <div class="relleno-formulario row">
-            <div class="col-md-6 mx-auto">
-                <form action="mailto:jerecandia@hotmail.com" method="post">
-                    <legend>Formulario de Registro</legend>
-                <label> Nombre: <input type="text" name="Nombre"></LABel>
-                    <br>
-                    <label> Apellido: <input type="text" name="Apellido"></label>
-                    <br>
-                    <label for="">Dirección: <input type="text" name="dirección"></label> 
-                    <br>
-                    <label> Localidad: <input type="text" name="ciudad"></label>
-                    <br>
-                    <label>Teléfono: <input type="number" name="telefono"></label>
-                    <br>
-                    <input type="submit" name="enviar">
-                </form>
+    <main id="contenido">
+        <section class="formulario container" aria-labelledby="titulo-registro">
+            <div class="relleno-formulario row">
+                <div class="col-md-6 mx-auto">
+                    <h2 id="titulo-registro">Formulario de Registro</h2>
+                    <form id="form-registro" novalidate>
+                        <div id="registro-mensaje" role="status" aria-live="polite"></div>
+                    <div class="mb-3 text-start">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" class="form-control" required autocomplete="given-name" aria-describedby="error-nombre">
+                        <div id="error-nombre" class="invalid-feedback"></div>
+                    </div>
+                    <div class="mb-3 text-start">
+                        <label for="apellido" class="form-label">Apellido</label>
+                        <input type="text" id="apellido" name="apellido" class="form-control" required autocomplete="family-name" aria-describedby="error-apellido">
+                        <div id="error-apellido" class="invalid-feedback"></div>
+                    </div>
+                    <div class="mb-3 text-start">
+                        <label for="email" class="form-label">Correo electrónico</label>
+                        <input type="email" id="email" name="email" class="form-control" required autocomplete="email" aria-describedby="error-email">
+                        <div id="error-email" class="invalid-feedback"></div>
+                    </div>
+                    <div class="mb-3 text-start">
+                        <label for="direccion" class="form-label">Dirección</label>
+                        <input type="text" id="direccion" name="direccion" class="form-control" required autocomplete="street-address" aria-describedby="error-direccion">
+                        <div id="error-direccion" class="invalid-feedback"></div>
+                    </div>
+                    <div class="mb-3 text-start">
+                        <label for="ciudad" class="form-label">Localidad</label>
+                        <input type="text" id="ciudad" name="ciudad" class="form-control" required autocomplete="address-level2" aria-describedby="error-ciudad">
+                        <div id="error-ciudad" class="invalid-feedback"></div>
+                    </div>
+                    <div class="mb-3 text-start">
+                        <label for="telefono" class="form-label">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" class="form-control" required autocomplete="tel" minlength="8" aria-describedby="error-telefono">
+                        <div id="error-telefono" class="invalid-feedback"></div>
+                    </div>
+                        <button type="submit" class="btn btn-primary">Registrarse</button>
+                    </form>
+                </div>
             </div>
-        </div>
-    </div>
-    
-
-
-    <fieldset>
-      <legend>Example legend</legend>
-      <p>
-        <label for="input">Input de ejemplo</label>
-        <input type="text" id="input" placeholder="Example input">
-      </p>
-      <p>
-        <label for="email">Example email</label>
-        <input type="email" id="email" placeholder="test@example.com">
-      </p>
-      <p>
-        <label for="tel">Example telephone</label>
-        <input type="tel" id="tel">
-      </p>
-      <p>
-        <label for="url">Example url</label>
-        <input type="url" id="url">
-      </p>
-      <p>
-        <label for="number">Example number</label>
-        <input type="number" id="number">
-      </p>
-      <p>
-        <label for="search">Example search</label>
-        <input type="search" id="search">
-      </p>
-      <p>
-        <label for="range">Example range</label>
-        <input type="range" id="range" min="0" max="10">
-      </p>
-      <p>
-        <label for="file">Example file input</label>
-        <input type="file" id="file">
-      </p>
-      <p>
-        <label for="select">Example select</label>
-        <select id="select">
-          <option value="">Choose...</option>
-          <optgroup label="Option group 1">
-            <option value="">Option 1</option>
-            <option value="">Option 2</option>
-            <option value="">Option 3</option>
-          </optgroup>
-          <optgroup label="Option group 2">
-            <option value="">Option 4</option>
-            <option value="">Option 5</option>
-            <option value="">Option 6</option>
-          </optgroup>
-        </select>
-      </p>
-      <p>
-        <label>
-          <input type="checkbox" value="">
-          Check this checkbox
-        </label>
-      </p>
-      <p>
-        <label>
-          <input type="radio" name="optionsRadios" id="optionsRadios1" value="option1" checked="">
-          Option one is this and that
-        </label>
-        <label>
-          <input type="radio" name="optionsRadios" id="optionsRadios2" value="option2">
-          Option two is something else that's also super long to demonstrate the wrapping of these fancy form controls.
-        </label>
-        <label>
-          <input type="radio" name="optionsRadios" id="optionsRadios3" value="option3" disabled="">
-          Option three is disabled
-        </label>
-      </p>
-      <p>
-        <label for="textarea">Example textarea</label>
-        <textarea id="textarea" rows="3"></textarea>
-      </p>
-      <p>
-        <label for="date">Example date</label>
-        <input type="date" id="date">
-      </p>
-      <p>
-        <label for="time">Example time</label>
-        <input type="time" id="time">
-      </p>
-      <p>
-        <label for="password">Example password</label>
-        <input type="password" id="password">
-      </p>
-      <p>
-        <label for="datetime-local">Example datetime-local</label>
-        <input type="datetime-local" id="datetime-local">
-      </p>
-      <p>
-        <label for="week">Example week</label>
-        <input type="week" id="week">
-      </p>
-      <p>
-        <label for="month">Example month</label>
-        <input type="month" id="month">
-      </p>
-      <p>
-        <label for="color">Example color</label>
-        <input type="color" id="color">
-      </p>
-      <p>
-        <label for="output">Example output</label>
-        <output name="result" id="output">100</output>
-      </p>
-      <p>
-        <button type="submit">Button submit</button>
-        <input type="submit" value="Input submit button">
-        <input type="reset" value="Input reset button">
-        <input type="button" value="Input button">
-      </p>
-      <p>
-        <button type="submit" disabled="">Button submit</button>
-        <input type="submit" value="Input submit button" disabled="">
-        <input type="reset" value="Input reset button" disabled="">
-        <input type="button" value="Input button" disabled="">
-      </p>
-    </fieldset>
-    
-
-
-    <!-- <div class="container">
-        <div class="row">
-          <div class="col-md-6 mx-auto">
-            <div class="mi-div ">
-              <p> Contenido centrado</p>
-            </div>
-          </div>
-        </div>
-      </div> -->
-
+        </section>
+    </main>
 
     <footer class="bg-dark text-light py-3">
         <div class="container text-center">
             <div class="mb-2">
-                <a href="http://www.github.com" class="fa fa-github"></a>
-                <a href="http://www.facebook.com" class="fa fa-facebook"></a>
-                <a href="http://www.instagram.com" class="fa fa-instagram"></a>
-                <a href="http://www.twitter.com" class="fa fa-twitter"></a>
+                <a href="https://github.com/CandiaJere/ProyectoMrElectro_FrontEnd" class="fa fa-github" target="_blank" rel="noopener" aria-label="GitHub del proyecto"></a>
+                <a href="https://www.facebook.com" class="fa fa-facebook" target="_blank" rel="noopener" aria-label="Facebook"></a>
+                <a href="https://www.instagram.com" class="fa fa-instagram" target="_blank" rel="noopener" aria-label="Instagram"></a>
+                <a href="https://www.twitter.com" class="fa fa-twitter" target="_blank" rel="noopener" aria-label="Twitter"></a>
             </div>
-            <p>Todos los derechos reservados 2024</p>
+            <p class="mb-0">Todos los derechos reservados <span id="anio">2026</span></p>
         </div>
     </footer>
+
+    <!-- Carrito de compras (panel lateral) -->
+    <aside class="offcanvas offcanvas-end" tabindex="-1" id="carrito" aria-labelledby="carrito-titulo">
+        <div class="offcanvas-header">
+            <h2 id="carrito-titulo" class="offcanvas-title">Tu carrito</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="carrito-mensaje" role="status" aria-live="polite"></div>
+            <ul id="carrito-lista" class="list-unstyled carrito-lista"></ul>
+            <div class="carrito-pie mt-auto">
+                <p class="carrito-total">Total: <strong id="carrito-total">US$ 0,00</strong></p>
+                <div class="d-grid gap-2">
+                    <button type="button" id="btn-finalizar" class="btn btn-success">Finalizar compra</button>
+                    <button type="button" id="btn-vaciar" class="btn btn-outline-danger">Vaciar carrito</button>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Avisos (toasts) -->
+    <div id="avisos" class="toast-container position-fixed bottom-0 end-0 p-3" aria-live="polite" aria-atomic="true"></div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-
+    <script src="js/script.js"></script>
 </body>
-
-
 </html>

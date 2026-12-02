@@ -1,0 +1,401 @@
+/* =========================================================
+   Mr Electro - Hoja de estilos principal
+   ========================================================= */
+
+:root {
+    --azul: #1C6EA4;
+    --celeste: #5FCCFF;
+    --oscuro: #0b2236;
+    --gris-claro: #f0f4f8;
+}
+
+body {
+    font-family: 'Maven Pro', sans-serif;
+    font-optical-sizing: auto;
+    color: #1d2a35;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Dosis', sans-serif;
+}
+
+/* ---------- Accesibilidad ---------- */
+.saltar-contenido {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 2000;
+    background: #fff;
+    padding: .5rem 1rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--celeste);
+    outline-offset: 2px;
+}
+
+/* ---------- Encabezado ---------- */
+header {
+    background-color: var(--oscuro);
+    background-image: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2aad6b14-3fd9-4933-8766-62be63939bfb/d7j986x-9fca973b-e2bb-46ba-8681-f6132303c833.jpg/v1/fill/w_1000,h_669,q_75,strp/lightning_stroke_thunder_bolt_by_smoshtae_d7j986x-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjY5IiwicGF0aCI6IlwvZlwvMmFhZDZiMTQtM2ZkOS00OTMzLTg3NjYtNjJiZTYzOTM5YmZiXC9kN2o5ODZ4LTlmY2E5NzNiLWUyYmItNDZiYS04NjgxLWY2MTMyMzAzYzgzMy5qcGciLCJ3aWR0aCI6Ijw9MTAwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.qWOu8T_VGvQb-bRutFZE2h24UJy9yI_3Zxg_l170ZoQ");
+    background-size: cover;
+    background-position: center;
+    padding: 1%;
+}
+
+.logo {
+    margin: 0;
+    width: 180px;
+    height: 200px;
+    padding: 10px;
+    object-fit: contain;
+}
+
+header h1 {
+    text-align: center;
+    text-shadow: -12px 2px 7px var(--azul);
+    font-size: 27px;
+    letter-spacing: -0.4px;
+    word-spacing: 2.4px;
+    color: var(--celeste);
+    font-weight: 700;
+}
+
+header h1 a,
+header h1 a:hover {
+    color: var(--celeste);
+    text-decoration: none;
+}
+
+.eslogan {
+    color: #fff;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    margin: 1px 2px 10px 1px;
+    text-align: center;
+}
+
+/* ---------- Lista de navegación ---------- */
+.navbar-nav .nav-link {
+    padding: .6rem 1rem;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--celeste) !important;
+    border-bottom: 2px solid var(--celeste);
+}
+
+.btn-carrito {
+    white-space: nowrap;
+}
+
+/* ---------- Texto general ---------- */
+.texto {
+    text-align: justify;
+    font-family: 'Maven Pro', sans-serif;
+    font-style: normal;
+}
+
+.articulo {
+    box-shadow: 2px 2px 7px 1px var(--azul);
+}
+
+.card.scale-up:hover {
+    transform: scale(1.03);
+    transition: transform .3s ease;
+}
+
+/* ---------- Productos (Flexbox) ---------- */
+.barra-filtros {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.barra-filtros select {
+    max-width: 280px;
+}
+
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.productos .card {
+    flex: 1 1 250px;
+    max-width: 320px;
+    box-shadow: 2px 2px 7px 1px rgba(28, 110, 164, .45);
+}
+
+.productos .card-img-top {
+    height: 220px;
+    object-fit: contain;
+    padding: 1rem;
+    background: #fff;
+}
+
+.productos .card-title {
+    font-size: 1rem;
+    min-height: 3em;
+}
+
+.precio {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--azul);
+}
+
+/* ---------- Reseñas (Grid) ---------- */
+.resenas-seccion {
+    background: linear-gradient(135deg, #e8f4fc 0%, #cfe8f7 100%);
+}
+
+.resenas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.resena {
+    margin: 0;
+    padding: 1.5rem;
+    background: #fff;
+    border-radius: 10px;
+    border-left: 5px solid var(--azul);
+    box-shadow: 2px 2px 7px 1px rgba(28, 110, 164, .35);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.resena-destacada {
+    grid-column: span 2;
+    background: var(--oscuro);
+    color: #fff;
+    border-left-color: var(--celeste);
+}
+
+.resena-destacada blockquote p {
+    font-size: 1.35rem;
+}
+
+.resena blockquote {
+    margin: 0 0 1rem;
+}
+
+.resena figcaption {
+    font-size: .9rem;
+    opacity: .85;
+}
+
+.estrellas {
+    color: #f5b301;
+    white-space: nowrap;
+}
+
+/* ---------- Contacto ---------- */
+.contacto {
+    max-width: 1000px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.contacto-info h2 {
+    text-align: left;
+}
+
+.contacto-form {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+    background: #fff;
+    padding: 1.8rem;
+    border-radius: 10px;
+    box-shadow: 2px 2px 7px 1px rgba(28, 110, 164, .45);
+}
+
+.contacto-form input,
+.contacto-form textarea {
+    border: 1px solid #b8c4d0;
+    border-radius: 6px;
+    padding: .6rem .8rem;
+    font: inherit;
+    margin-bottom: .2rem;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+    border-color: var(--azul);
+}
+
+/* Validación (formularios) */
+.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+.invalid-feedback {
+    display: block;
+    min-height: 1.2em;
+    margin-bottom: .4rem;
+    font-size: .875rem;
+}
+
+.invalid-feedback:empty {
+    display: none;
+}
+
+/* ---------- Formulario de registro ---------- */
+.formulario {
+    padding: 20px;
+    background-color: rgb(204, 204, 204);
+    border: 2px solid black;
+    border-radius: 25px;
+    margin: 4% auto;
+    max-width: 760px;
+}
+
+.relleno-formulario {
+    text-align: center;
+}
+
+/* ---------- Carrito ---------- */
+.carrito-lista {
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+}
+
+.carrito-item {
+    display: grid;
+    grid-template-columns: 64px 1fr auto;
+    gap: .75rem;
+    padding: .75rem 0;
+    border-bottom: 1px solid #dee2e6;
+    align-items: center;
+}
+
+.carrito-item img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.carrito-item h3 {
+    font-size: .95rem;
+    margin: 0 0 .25rem;
+}
+
+.carrito-cantidad {
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+}
+
+.carrito-cantidad input {
+    width: 3.2rem;
+    text-align: center;
+}
+
+.carrito-pie {
+    padding-top: 1rem;
+    border-top: 2px solid var(--azul);
+}
+
+.carrito-total {
+    font-size: 1.25rem;
+    text-align: right;
+}
+
+/* ---------- Footer y redes sociales ---------- */
+footer {
+    background-color: black;
+    color: azure;
+    text-align: center;
+}
+
+.fa {
+    padding: 10px;
+    font-size: 30px;
+    width: 8px;
+    text-align: center;
+    text-decoration: none;
+    margin: 1px;
+    border-radius: 10px;
+}
+
+.fa-facebook, .fa-instagram, .fa-twitter, .fa-github {
+    color: #fff;
+}
+
+footer a:hover {
+    color: var(--celeste);
+}
+
+/* ---------- Media queries ---------- */
+@media (max-width: 992px) {
+    .resenas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .resena-destacada {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 768px) {
+    .contacto {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    .contacto-info h2 {
+        text-align: center;
+    }
+    .resenas-grid {
+        grid-template-columns: 1fr;
+    }
+    .resena-destacada {
+        grid-column: auto;
+    }
+    .logo {
+        width: 120px;
+        height: 140px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contacto-form {
+        padding: 1.2rem;
+    }
+    .contacto-form .btn {
+        width: 100%;
+    }
+    .formulario {
+        margin: 6% 3%;
+        padding: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card.scale-up:hover {
+        transform: none;
+    }
+    .animate__animated {
+        animation: none !important;
+    }
+}
