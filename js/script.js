@@ -1,8 +1,5 @@
-/* =========================================================
-   Mr Electro - script.js
-   Interactividad: API (fetch), carrito (localStorage),
-   validación de formularios y mensajes al usuario.
-   ========================================================= */
+
+
 'use strict';
 
 const API_URL = 'https://fakestoreapi.com/products';
@@ -19,7 +16,7 @@ const PLACEHOLDER_IMG = 'data:image/svg+xml;utf8,' + encodeURIComponent(
 let productos = [];
 let carrito = cargarCarrito();
 
-/* ---------- Utilidades ---------- */
+/*Utilidades */
 const formatearPrecio = (n) =>
     new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'USD' }).format(n);
 
@@ -55,7 +52,7 @@ function mostrarAviso(texto) {
     new bootstrap.Toast(toast, { delay: 2500 }).show();
 }
 
-/* ---------- Carrito: persistencia ---------- */
+/*Carrito */
 function cargarCarrito() {
     try {
         const guardado = JSON.parse(localStorage.getItem(CLAVE_CARRITO));
@@ -74,7 +71,7 @@ function guardarCarrito() {
     }
 }
 
-/* ---------- Carrito: operaciones ---------- */
+/*Carrito operaciones*/
 function agregarAlCarrito(id) {
     const producto = productos.find((p) => String(p.id) === String(id));
     if (!producto) return;
@@ -200,7 +197,8 @@ function iniciarCarrito() {
     document.getElementById('btn-finalizar')?.addEventListener('click', finalizarCompra);
 
     // Mantiene el carrito sincronizado entre pestañas
-    window.addEventListener('storage', (e) => {
+   
+   window.addEventListener('storage', (e) => {
         if (e.key === CLAVE_CARRITO) {
             carrito = cargarCarrito();
             renderCarrito();
@@ -208,7 +206,7 @@ function iniciarCarrito() {
     });
 }
 
-/* ---------- Productos (Fetch API) ---------- */
+/* Productos API */
 async function pedirJSON(url) {
     const res = await fetch(url);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -219,7 +217,8 @@ async function cargarProductos() {
     const contenedor = document.getElementById('lista-productos');
     if (!contenedor) return;
     const estado = document.getElementById('estado-productos');
-    estado.textContent = 'Cargando productos…';
+   
+   estado.textContent = 'Cargando productos…';
 
     try {
         productos = await pedirJSON(API_URL);
@@ -228,7 +227,8 @@ async function cargarProductos() {
         console.warn('Falló la API, uso catálogo local:', errorApi);
         try {
             productos = await pedirJSON(API_RESPALDO);
-            estado.textContent = 'No pudimos conectar con la API. Mostramos el catálogo local.';
+        
+           estado.textContent = 'No pudimos conectar con la API. Mostramos el catálogo local.';
         } catch (errorLocal) {
             contenedor.setAttribute('aria-busy', 'false');
             estado.replaceChildren(
@@ -247,7 +247,8 @@ function llenarCategorias() {
     const select = document.getElementById('filtro-categoria');
     if (!select) return;
     const categorias = [...new Set(productos.map((p) => p.category))];
-    select.replaceChildren(crear('option', { value: 'todas', texto: 'Todas' }));
+   
+   select.replaceChildren(crear('option', { value: 'todas', texto: 'Todas' }));
     categorias.forEach((c) => {
         select.append(crear('option', { value: c, texto: c.charAt(0).toUpperCase() + c.slice(1) }));
     });
@@ -375,7 +376,7 @@ function iniciarFormularioRegistro() {
     });
 }
 
-/* ---------- Inicio ---------- */
+/*Inicio  */
 document.addEventListener('DOMContentLoaded', () => {
     const anio = document.getElementById('anio');
     if (anio) anio.textContent = new Date().getFullYear();
