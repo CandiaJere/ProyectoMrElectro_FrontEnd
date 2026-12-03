@@ -2,7 +2,7 @@
 
 'use strict';
 
-const API_URL = 'https://fakestoreapi.com/products';
+const API_URL = 'https://my-json-server.typicode.com/CandiaJere/ProyectoMrElectro_FrontEnd/productos';
 const API_RESPALDO = 'data/productos.json';
 const CLAVE_CARRITO = 'mrelectro_carrito';
 const FORMSPREE_PLACEHOLDER = 'TU_ID';
